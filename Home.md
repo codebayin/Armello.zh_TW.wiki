@@ -11,5 +11,8 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * Zosha: 佐沙
 
 ##統一名詞
-* The Wyld: 大地之母
-* Explode: 爆擊
+* The Wyld: 大地之母 (簡中為怀尔德)
+* Explode: 爆擊 (簡中為爆炸)
+* Bane 災厄 (簡中為贝恩)
+* King: 國王 (簡中為国王)
+* King's guard: 皇家守衛 (簡中為国王卫队)
