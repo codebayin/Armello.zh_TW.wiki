@@ -16,3 +16,5 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * Bane 災厄 (簡中為贝恩)
 * King: 國王 (簡中為国王)
 * King's guard: 皇家守衛 (簡中為国王卫队)
+* Action Point: 行動點數 (簡中為动作点、行动点数)
+* Clan Grounds: 部族領地 (簡中為领地、部族领地、家族领地)
