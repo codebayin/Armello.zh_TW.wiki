@@ -1,20 +1,33 @@
 Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 
-##統一英雄名稱
-* Amber: 安柏 (簡中為安布尔，部分誤翻為琥珀)
-* Barnaby: 巴納比 (簡中為巴纳比)
+以下是目前翻譯中統一的名詞，括號內為簡體中文翻譯，供比較時使用。
+
+## 英雄
+* Amber: 安柏 (安布尔，部分誤翻為琥珀)
+* Barnaby: 巴納比 (巴纳比)
 * Brun: 布朗
-* Mercurio: 默丘里歐 (簡中為墨丘里奥)
-* River: 莉芙 (簡中為里弗，部分誤翻為河流)
-* Sana: 莎娜 (簡中為萨那)
-* Thane: 賽恩 (簡中為塞恩)
+* Mercurio: 默丘里歐 (墨丘里奥)
+* River: 莉芙 (里弗，部分誤翻為河流)
+* Sana: 莎娜 (萨那)
+* Thane: 賽恩 (塞恩)
 * Zosha: 佐沙
 
-##統一名詞
-* The Wyld: 大地之母 (簡中為怀尔德)
-* Explode: 爆擊 (簡中為爆炸)
-* Bane 災厄 (簡中為贝恩)
-* King: 國王 (簡中為国王)
-* King's guard: 皇家守衛 (簡中為国王卫队)
-* Action Point: 行動點數 (簡中為动作点、行动点数)
-* Clan Grounds: 部族領地 (簡中為领地、部族领地、家族领地)
+## 地形
+* Dungeon: 地城 (地牢)
+* Forest: 森林
+* Mountains: 山嶺 (山地)
+* Planes: 平原
+* Settlement: 聚落 (定居点、聚落)
+* Stone Circle: 巨石陣 (巨石阵)
+* Swamp: 沼澤 (沼泽)
+* Palace Gardens: 皇宮花園 (皇宫花园、宫殿花园)
+
+## 名詞
+* The Wyld: 大地之母 (怀尔德)
+* Explode: 爆擊 (爆炸)
+* Bane 災厄 (贝恩)
+* King: 國王 (国王)
+* King's guard: 皇家守衛 (国王卫队)
+* Action Point: 行動點數 (动作点、行动点数)
+* Clan Grounds: 部族領地 (领地、部族领地、家族领地)
+* board: 圖板 (桌面)
