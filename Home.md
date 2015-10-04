@@ -30,4 +30,4 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * King's guard: 皇家守衛 (国王卫队)
 * Action Point: 行動點數 (动作点、行动点数)
 * Clan Grounds: 部族領地 (领地、部族领地、家族领地)
-* board: 棋盤 (桌面)
+* board: 圖板 (桌面)
