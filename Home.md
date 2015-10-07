@@ -44,3 +44,16 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * Action Point: 行動點數 (动作点、行动点数)
 * Clan Grounds: 部族領地 (领地、部族领地、家族领地)
 * board: 圖板 (桌面)
+
+## 戰鬥系統
+* Ambushed!：遭遇伏擊！ (遭遇伏击!)
+* Annihilation：消滅 (消灭)
+* attack：攻擊 (攻击)
+* Blocked!：格檔！ (受阻!)
+* Hit!：擊中！ (击中!)
+* Piercing!：刺穿！ (刺穿!)
+* defence：防禦 (防御)
+* Evading：閃避 (躲闪)
+* Humiliation： (耻辱)
+* Killing Blow：致命一擊 (致命一击)
+* Overkill： (过度的杀伤力)
