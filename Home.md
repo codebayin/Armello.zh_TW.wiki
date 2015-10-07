@@ -15,8 +15,8 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 ## 屬性
 * Fight: 戰鬥力 (战斗能力、战力)
 * Health: 生命力 (生命值)
-* Body: 生命力 (体力，部分誤翻為尸体)
-* Wits: 智慧力 (智慧)
+* Body: 生命力 (体力，部分誤翻為尸体) Body 跟 Health 是一樣的
+* Wits: 應變力 (智慧)
 * Spirit: 精神力 (精神、精力)
 
 ## 資源
