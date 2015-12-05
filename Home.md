@@ -45,6 +45,7 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * Action Point: 行動點數 (动作点、行动点数)
 * Clan Grounds: 部族領地 (领地、部族领地、家族领地)
 * board: 圖板 (桌面)
+* caravan: 商隊
 
 ## 戰鬥系統
 * Ambushed!：遭遇伏擊！ (遭遇伏击!)
