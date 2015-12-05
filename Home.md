@@ -34,6 +34,7 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * Stone Circle: 巨石陣 (巨石阵)
 * Swamp: 沼澤 (沼泽)
 * Palace Gardens: 皇宮花園 (皇宫花园、宫殿花园)
+* Snow：雪地
 
 ## 名詞
 * The Wyld: 大地之母 (怀尔德)
@@ -57,3 +58,5 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * Humiliation： (耻辱)
 * Killing Blow：致命一擊 (致命一击)
 * Overkill： (过度的杀伤力)
+* Sword：寶劍
+* Shield：盾牌
