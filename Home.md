@@ -36,6 +36,12 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * Palace Gardens: 皇宮花園 (皇宫花园、宫殿花园)
 * Snow：雪地
 
+## 時間
+* Day: 白天
+* Night: 夜晚
+* Dawn: 黎明 (黎明)
+* Dusk: 黃昏 (黄昏)
+
 ## 名詞
 * The Wyld: 大地之母 (怀尔德)
 * Explode: 爆擊 (爆炸)
@@ -46,6 +52,8 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * Clan Grounds: 部族領地 (领地、部族领地、家族领地)
 * board: 圖板 (桌面)
 * caravan: 商隊
+* Treasure: 寶藏 (宝藏)
+* Trickery: 詭計 (诡术)
 
 ## 戰鬥系統
 * Ambushed!：遭遇伏擊！ (遭遇伏击!)
