@@ -69,3 +69,4 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * Overkill： (过度的杀伤力)
 * Sword：寶劍
 * Shield：盾牌
+* Wound：傷害(伤害)
