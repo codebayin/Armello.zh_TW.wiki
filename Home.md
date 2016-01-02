@@ -13,7 +13,7 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * Zosha: 佐沙
 
 ## 屬性
-* Fight: 戰鬥力 (战斗能力、战力)
+* Fight: 戰鬥力 (战斗能力、战力、攻击)
 * Health: 生命力 (生命值)
 * Body: 生命力 (体力，部分誤翻為尸体) Body 跟 Health 是一樣的
 * Wits: 應變力 (智慧)
