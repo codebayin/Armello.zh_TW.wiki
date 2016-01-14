@@ -5,11 +5,15 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 ## 英雄
 * Amber: 安柏 (安布尔，部分誤翻為琥珀)
 * Barnaby: 巴納比 (巴纳比)
-* Brun: 布朗
+* Brun: 布朗 (布朗)
+* Horace: 賀拉斯 (贺拉斯)
 * Mercurio: 默丘里歐 (墨丘里奥)
 * River: 莉芙 (里弗，部分誤翻為河流)
 * Sana: 莎娜 (萨那)
+* Scarlet: 斯卡利特 (斯卡利特)
+* Sylas: 西拉斯 (西拉斯)
 * Thane: 賽恩 (塞恩)
+* Twiss: 特維斯(特维斯)
 * Zosha: 佐沙
 
 ## 屬性
