@@ -60,8 +60,9 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * caravan: 商隊
 * Treasure: 寶藏 (宝藏)
 * Trickery: 詭計 (诡术)
+* Trickery Card: 詭計卡 (诡术卡牌)
 * Spell: 魔法
-* Spell Card: 魔法卡 (符卡)
+* Spell Card: 魔法卡 (符卡、魔法卡)
 
 ## 戰鬥系統
 * Ambushed!：遭遇伏擊！ (遭遇伏击!)
