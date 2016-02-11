@@ -59,6 +59,8 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * board: 圖板 (桌面)
 * caravan: 商隊
 * Treasure: 寶藏 (宝藏)
+* Item: 道具 (道具)
+* Item Card: 道具卡 (道具卡牌)
 * Trickery: 詭計 (诡术)
 * Trickery Card: 詭計卡 (诡术卡牌)
 * Spell: 魔法
