@@ -66,6 +66,8 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * Trickery Card: 詭計卡 (诡术卡牌)
 * Spell: 魔法
 * Spell Card: 魔法卡 (符卡、魔法卡)
+* Inventory: 裝備欄 (库存)
+* Party: 隊伍欄 (队伍)
 
 ## 戰鬥系統
 * Ambushed!：遭遇伏擊！ (遭遇伏击!)
