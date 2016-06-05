@@ -49,6 +49,7 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 ## 名詞
 * The Wyld: 大地之母 (怀尔德)
 * Druids: 德魯伊 (德鲁伊)
+* Goblin: 哥布林 (小妖)
 * Explode: 爆擊 (爆炸)
 * Bane: 厄魔 (贝恩)
 * King: 國王 (国王)
