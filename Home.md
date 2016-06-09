@@ -42,7 +42,7 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 
 ## 時間
 * Day: 白天
-* Night: 夜晚
+* Night: 夜晚、黑夜
 * Dawn: 黎明 (黎明)
 * Dusk: 黃昏 (黄昏)
 
