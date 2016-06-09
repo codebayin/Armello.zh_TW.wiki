@@ -82,7 +82,7 @@ Armello.zh_TW 是一個為 Armello 做正體中文化的專案。
 * Evading：閃避 (躲闪)
 * Humiliation： (耻辱)
 * Killing Blow：致命一擊 (致命一击)
-* Overkill： 爆擊 (过度的杀伤力)
+* Overkill： (过度的杀伤力)
 * Sword：寶劍
 * Shield：盾牌
 * Wound：傷害(伤害)
